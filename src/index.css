@@ -240,6 +240,16 @@ button > span {
   box-decoration-break: clone;
 }
 
+/* Section eyebrow — small, tracked, accent kicker. INTENTIONAL SINGLE USE:
+   the two column heads in Experience & Education. Everywhere else it was removed
+   (the catalogue tell is eyebrows-on-everything, one isolated pair reads as a
+   deliberate column label). */
+.eyebrow {
+  @apply text-xs font-semibold uppercase;
+  letter-spacing: 0.2em;
+  color: var(--accent);
+}
+
 /* Interactive boxes (projects, future) — accent border + drop shadow on
    hover, NO transform/raise. Softer neutral variant for non-clickable cards. */
 .card-interactive {

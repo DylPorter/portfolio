@@ -32,7 +32,7 @@ function claimDelay() {
   return start - now;
 }
 
-type RevealTag = "div" | "p" | "h1" | "a";
+type RevealTag = "div" | "p" | "h1" | "h2" | "a";
 type RevealProps = HTMLMotionProps<"div"> &
   Pick<HTMLMotionProps<"a">, "href" | "target" | "rel"> & { as?: RevealTag; ref?: Ref<HTMLDivElement> };
 

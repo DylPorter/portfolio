@@ -173,11 +173,11 @@ function Home() {
           <SectionHead title="Experience & Education" />
           <div className="grid grid-cols-1 md:grid-cols-2 gap-x-12 gap-y-12">
             <Reveal as="div" className="flex flex-col gap-6">
-              <h3 className="serif text-lg font-semibold text-[var(--ink)]">Experience</h3>
+              <span className="eyebrow">Experience</span>
               {EXPERIENCE.map((e) => <ResumeEntry key={e.name} {...e} />)}
             </Reveal>
             <Reveal as="div" className="flex flex-col gap-6">
-              <h3 className="serif text-lg font-semibold text-[var(--ink)]">Education</h3>
+              <span className="eyebrow">Education</span>
               {EDUCATION.map((e) => <ResumeEntry key={e.name} {...e} />)}
             </Reveal>
           </div>
@@ -190,10 +190,10 @@ function Home() {
 
         {/* ── CTA ──────────────────────────────────────── */}
         <Band id="contact" alt line="left" inner="py-12 md:py-20 gap-6">
+          <Reveal as="h2" className="text-4xl md:text-5xl font-bold tracking-[-0.02em] text-center">What are you<br />building?</Reveal>
           <Reveal as="div" className="card p-10 md:p-16 grid grid-cols-1 md:grid-cols-[1fr_1px_1fr] gap-10 md:gap-14 md:items-stretch">
             {/* Left — the pitch (centered on mobile, right-aligns toward the divider on desktop) */}
             <div className="flex flex-col justify-center gap-4 items-center text-center md:items-end md:text-right">
-              <h2 className="text-4xl font-bold tracking-[-0.02em]">Ready to<br />get building?</h2>
               <p className="text-[var(--body)] leading-relaxed max-w-sm">If you've got something in mind, whether it's a product, a hard AI problem, or an idea that needs shipping, I'd like to hear about it.</p>
             </div>
             {/* Centered divider (desktop only) */}
