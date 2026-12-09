@@ -67,7 +67,7 @@ export function CardDetail({
     <Modal open onClose={onClose}>
       <div className="flex flex-col gap-4">
         <div className="flex flex-col gap-1">
-          <span className="eyebrow">Brainstorm card</span>
+          <span className="text-sm text-neutral-500 dark:text-neutral-400">Brainstorm card</span>
           <h2 className="serif text-2xl font-semibold text-[var(--ink)]">{card.title}</h2>
           <span className="text-xs text-neutral-500">
             {card.author ? `${card.author} · ` : ""}updated {relativeTime(card.updated_at)}

@@ -32,7 +32,7 @@ export function Lightbox({ src, alt, onClose }: { src: string | null; alt: strin
           exit={{ opacity: 0 }}
           transition={{ duration: 0.25 }}
           onClick={onClose}
-          style={{ backgroundColor: "rgba(0,0,0,0.55)", backdropFilter: "blur(10px)" }}
+          style={{ backgroundColor: "rgba(0,0,0,0.62)" }}
         >
           <motion.img
             src={src}

@@ -67,7 +67,7 @@ export function ProjectPage() {
           <h1 className="serif text-4xl font-semibold tracking-[-0.02em] text-[var(--ink)]">{project.title}</h1>
           <span className="text-sm text-neutral-500 dark:text-neutral-400">{project.role}</span>
         </div>
-        {project.status && <p className="eyebrow mb-4">{project.status}</p>}
+        {project.status && <p className="text-sm text-neutral-500 dark:text-neutral-400 mb-4">{project.status}</p>}
 
         <p className="leading-relaxed text-[var(--body)] mb-8">{project.description}</p>
         </motion.div>

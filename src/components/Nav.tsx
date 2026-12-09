@@ -53,10 +53,9 @@ export function Nav({ theme, toggleTheme }: { theme: string; toggleTheme: () => 
         scrolled ? "md:max-w-3xl" : "md:max-w-6xl"
       }`}
     >
-      {/* The nav element itself carries NO backdrop-filter — an ancestor with
-          backdrop-filter would leave the dropdown (a descendant) with no page
-          backdrop to blur. The glass lives on an absolute sibling layer (.nav-bar)
-          so the mega dropdown keeps a clean backdrop and blurs identically. */}
+      {/* The nav plate is opaque (.nav-bar sibling layer). It used to be glass:
+          tint + backdrop-filter blur, a catalogued AI-site tell. Solid fill matches
+          the site's metal/keycap material instead. */}
       <nav className="relative flex items-center justify-between pointer-events-auto px-3 py-2 md:px-6 md:py-3 rounded-2xl">
         <span className="nav-bar" aria-hidden />
 

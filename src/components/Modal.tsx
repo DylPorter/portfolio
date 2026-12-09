@@ -50,7 +50,6 @@ export function Modal({ open, onClose, children }: { open: boolean; onClose: () 
           exit={{ backgroundColor: "rgba(0,0,0,0)" }}
           transition={{ duration: 0.2 }}
           onClick={onClose}
-          style={{ backdropFilter: "blur(4px)" }}
         >
           <motion.div
             ref={panelRef}

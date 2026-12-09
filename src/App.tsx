@@ -21,20 +21,19 @@ const EMAIL = "info@tdporter.dev";
 // skip the intro fade-in, while the initial load/refresh — also POP — still plays it.
 
 const EXPERIENCE = [
-  { logo: "/collective_logo.jpg", name: "Collective Global", role: "Full Stack AI Engineer", date: "2024 — Present", note: "Shipping production AI apps across healthcare, EdTech & SaaS." },
-  { logo: "/bsdeducation_logo.jpg", name: "BSD Education", role: "Coding Instructor", date: "2025 — Present", note: "Teaching 100+ kids aged 7–14 to build with code." },
+  { logo: "/collective_logo.jpg", name: "Collective Global", role: "Full Stack AI Engineer", date: "2024–Present", note: "Shipping production AI apps across healthcare, EdTech & SaaS." },
+  { logo: "/bsdeducation_logo.jpg", name: "BSD Education", role: "Coding Instructor", date: "2025–Present", note: "Teaching 100+ kids aged 7–14 to build with code." },
 ];
 const EDUCATION = [
-  { logo: "/hku_logo.jpeg", name: "University of Hong Kong", role: "BEng Computer Science", date: "2024 — 2028", note: "Internal Affairs Sec, Ricci Hall · ex-IBM Z Ambassador." },
-  { logo: "/dsc_logo.jpg", name: "DSC International School", role: "Ontario Secondary School Diploma", date: "2017 — 2024", note: "Top of the graduating class · Governor General's Medal." },
+  { logo: "/hku_logo.jpeg", name: "University of Hong Kong", role: "BEng Computer Science", date: "2024–2028", note: "Internal Affairs Sec, Ricci Hall · ex-IBM Z Ambassador." },
+  { logo: "/dsc_logo.jpg", name: "DSC International School", role: "Ontario Secondary School Diploma", date: "2017–2024", note: "Top of the graduating class · Governor General's Medal." },
 ];
 
 // Kicker copy should ADD something (a stance / a claim), not restate the title —
 // the Devansh/Vadim "subheader that has something to say" pattern.
-function SectionHead({ id, kicker, title, align = "left", action }: { id?: string; kicker?: string; title: string; align?: "left" | "right"; action?: React.ReactNode }) {
+function SectionHead({ id, title, align = "left", action }: { id?: string; title: string; align?: "left" | "right"; action?: React.ReactNode }) {
   return (
     <Reveal as="div" id={id} className={`flex flex-col gap-2 scroll-mt-28 ${align === "right" ? "md:items-end md:text-right" : ""}`}>
-      {kicker && <span className="eyebrow">✦ {kicker}</span>}
       <div className="flex items-end justify-between gap-4">
         <h2 className="text-3xl md:text-4xl font-semibold tracking-[-0.02em]">{title}</h2>
         {action}
@@ -145,8 +144,7 @@ function Home() {
                 </div>
                 <div className="lg:w-1/2 p-8 flex flex-col gap-3 justify-center relative">
                   <LuArrowUpRight className="absolute top-6 right-6 text-[var(--accent)] opacity-0 -translate-x-1 translate-y-1 transition-all duration-200 group-hover:opacity-100 group-hover:translate-x-0 group-hover:translate-y-0" size={18} />
-                  <span className="eyebrow">{featuredProject.role}</span>
-                  <span className="serif text-3xl font-semibold text-[var(--ink)]">{featuredProject.title}</span>
+                  <span className="flex items-baseline gap-3 flex-wrap"><span className="serif text-3xl font-semibold text-[var(--ink)]">{featuredProject.title}</span><span className="text-sm text-neutral-500 dark:text-neutral-400">{featuredProject.role}</span></span>
                   <span className="text-sm text-[var(--body)] leading-relaxed">{featuredProject.tagline}</span>
                 </div>
               </Link>
@@ -161,8 +159,7 @@ function Home() {
                     className="group card card-interactive p-6 h-full text-left flex flex-col gap-2 relative"
                   >
                     <LuArrowUpRight className="absolute top-5 right-5 text-[var(--accent)] opacity-0 -translate-x-1 translate-y-1 transition-all duration-200 group-hover:opacity-100 group-hover:translate-x-0 group-hover:translate-y-0" size={17} />
-                    <span className="eyebrow">{p.role}</span>
-                    <span className="serif text-2xl font-semibold text-[var(--ink)]">{p.title}</span>
+                    <span className="flex items-baseline gap-3 flex-wrap"><span className="serif text-2xl font-semibold text-[var(--ink)]">{p.title}</span><span className="text-sm text-neutral-500 dark:text-neutral-400">{p.role}</span></span>
                     <span className="text-sm text-[var(--body)] leading-relaxed">{p.tagline}</span>
                   </Link>
                 </Reveal>
@@ -176,11 +173,11 @@ function Home() {
           <SectionHead title="Experience & Education" />
           <div className="grid grid-cols-1 md:grid-cols-2 gap-x-12 gap-y-12">
             <Reveal as="div" className="flex flex-col gap-6">
-              <span className="eyebrow">Experience</span>
+              <h3 className="serif text-lg font-semibold text-[var(--ink)]">Experience</h3>
               {EXPERIENCE.map((e) => <ResumeEntry key={e.name} {...e} />)}
             </Reveal>
             <Reveal as="div" className="flex flex-col gap-6">
-              <span className="eyebrow">Education</span>
+              <h3 className="serif text-lg font-semibold text-[var(--ink)]">Education</h3>
               {EDUCATION.map((e) => <ResumeEntry key={e.name} {...e} />)}
             </Reveal>
           </div>
@@ -196,8 +193,7 @@ function Home() {
           <Reveal as="div" className="card p-10 md:p-16 grid grid-cols-1 md:grid-cols-[1fr_1px_1fr] gap-10 md:gap-14 md:items-stretch">
             {/* Left — the pitch (centered on mobile, right-aligns toward the divider on desktop) */}
             <div className="flex flex-col justify-center gap-4 items-center text-center md:items-end md:text-right">
-              <span className="eyebrow">Let's talk</span>
-              <h2 className="text-4xl font-bold tracking-[-0.02em]">Let's build<br />something <span className="text-[var(--accent)]">together</span>.</h2>
+              <h2 className="text-4xl font-bold tracking-[-0.02em]">Ready to<br />get building?</h2>
               <p className="text-[var(--body)] leading-relaxed max-w-sm">If you've got something in mind, whether it's a product, a hard AI problem, or an idea that needs shipping, I'd like to hear about it.</p>
             </div>
             {/* Centered divider (desktop only) */}

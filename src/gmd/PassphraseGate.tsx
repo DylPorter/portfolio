@@ -24,7 +24,7 @@ export function PassphraseGate({ onUnlock }: { onUnlock: () => void }) {
     <div className="min-h-[70vh] flex items-center justify-center px-6">
       <form onSubmit={submit} className="card p-8 md:p-10 w-full max-w-sm flex flex-col gap-5">
         <div className="flex flex-col gap-2">
-          <span className="eyebrow flex items-center gap-1.5">
+          <span className="text-sm text-neutral-500 dark:text-neutral-400 flex items-center gap-1.5">
             <LuLock size={13} /> Members only
           </span>
           <h1 className="serif text-3xl font-semibold text-[var(--ink)]">GMD Studios</h1>

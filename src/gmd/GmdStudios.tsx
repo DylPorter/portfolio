@@ -135,7 +135,7 @@ export function GmdStudios() {
   return (
     <main className="w-full max-w-[100rem] mx-auto px-6 md:px-8 py-10 md:py-14 flex flex-col gap-6">
       <header className="flex flex-col gap-1.5">
-        <span className="eyebrow">✦ The war room</span>
+        <span className="text-sm text-neutral-500 dark:text-neutral-400">The war room</span>
         <h1 className="serif text-4xl font-semibold text-[var(--ink)] tracking-[-0.02em]">GMD Studios</h1>
         <p className="text-sm text-[var(--body)] max-w-xl leading-relaxed">
           Every column is a game idea. Every card is a spark. Drag to shuffle, click a card to flesh it out.

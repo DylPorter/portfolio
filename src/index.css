@@ -191,7 +191,7 @@ button > span {
 }
 
 .card {
-  @apply border-1 rounded-2xl border-neutral-200 dark:border-neutral-800 shadow dark:shadow-lg/50 dark:shadow-black bg-white/75 dark:bg-neutral-900/75 backdrop-blur;
+  @apply border-1 rounded-2xl border-neutral-200 dark:border-neutral-800 shadow dark:shadow-lg/50 dark:shadow-black bg-white dark:bg-[#1a1a1a];
   transition-property: color, background-color, box-shadow, border-color;
   transition-duration: 200ms;
 }
@@ -238,13 +238,6 @@ button > span {
   margin-inline: -0.1em;
   -webkit-box-decoration-break: clone;
   box-decoration-break: clone;
-}
-
-/* Section eyebrow — small, tracked, accent-coloured kicker */
-.eyebrow {
-  @apply text-xs font-semibold uppercase;
-  letter-spacing: 0.2em;
-  color: var(--accent);
 }
 
 /* Interactive boxes (projects, future) — accent border + drop shadow on
@@ -458,16 +451,14 @@ button > span {
    NAV MEGA-MENU — the "Work" trigger opens a bento of project tiles. CSS-driven
    (hover + focus-within) so it serves mouse, keyboard and touch-focus alike.
    ========================================================================== */
-/* Glass bar layer — carries the nav's blur/tint so the mega dropdown (a sibling in
-   the DOM, not a descendant of a backdrop-filtered element) keeps a clean page
-   backdrop and blurs identically. Matches bg-white/75 · neutral-900/75 + blur(8px). */
+/* Solid plate under the nav. Was glass (tint + blur): the frosted panel is a
+   catalogued AI-website tell, and this site's material language is opaque metal,
+   not glass. The mega dropdown (DOM sibling) matches the solid fill. */
 .nav-bar {
   position: absolute;
   inset: 0;
   border-radius: 1rem;
-  background: rgba(23, 23, 23, 0.75);
-  -webkit-backdrop-filter: blur(8px);
-  backdrop-filter: blur(8px);
+  background: #171717;
   border: 1px solid #262626;
   box-shadow: 0 12px 32px -14px rgba(0, 0, 0, 0.6);
   transition: background-color 200ms ease, border-color 200ms ease;
@@ -475,7 +466,7 @@ button > span {
   z-index: 0;
 }
 html.light .nav-bar {
-  background: rgba(255, 255, 255, 0.75);
+  background: #ffffff;
   border-color: #e5e5e5;
   box-shadow: 0 2px 6px -2px rgba(0, 0, 0, 0.1);
 }
@@ -505,8 +496,7 @@ html.light .nav-bar {
   transform: translateX(-50%);
   visibility: hidden;
   translate: 0 8px;
-  /* No opacity fade — animating opacity on this (the backdrop-blurred panel's ancestor)
-     makes the blur pop in only at the end. Slide + visibility keeps blur on from frame 1. */
+  /* No opacity fade — slide + visibility only, matching the nav plate's motion. */
   transition: translate 200ms var(--ease-out), visibility 200ms;
   z-index: 60;
 }
@@ -529,7 +519,7 @@ html.light .nav-bar {
   transition: none; /* vanish instantly — no slide-down on the way out */
 }
 .nav-group.mega-shut .nav-chev { transform: none; }
-/* Frosted to MATCH the nav bar: same neutral-900/75 · white/75 + blur + rounding. */
+/* Solid to MATCH the nav plate: same opaque fill + rounding. */
 .mega-grid {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -537,14 +527,12 @@ html.light .nav-bar {
   padding: 8px;
   border-radius: 16px;
   border: 1px solid #262626;
-  background: rgba(23, 23, 23, 0.75);
-  -webkit-backdrop-filter: blur(10px);
-  backdrop-filter: blur(10px);
+  background: #171717;
   box-shadow: 0 20px 44px -22px rgba(0, 0, 0, 0.5);
 }
 html.light .mega-grid {
   border-color: #e5e5e5;
-  background: rgba(255, 255, 255, 0.75);
+  background: #ffffff;
 }
 /* On mobile there's no room to centre under the trigger — pin it across the viewport
    just under the nav bar instead. */

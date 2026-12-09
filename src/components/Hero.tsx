@@ -45,10 +45,10 @@ export function Hero() {
       <div className="flex flex-col md:flex-1 items-center text-center md:items-start md:text-left">
         <Reveal as="h1" className="text-6xl md:text-7xl font-bold tracking-[-0.03em] leading-[0.95]">Dylan Porter</Reveal>
         <Reveal as="p" className="mt-7 text-lg md:text-xl leading-relaxed text-[var(--body)] max-w-2xl">
-          I build production AI systems across sourcing, healthcare, and education as a full-stack AI engineer in Hong Kong.
+          I build AI systems that have to keep working once a customer is on the other end. Sourcing agents, vet-clinic records, classroom tools.
         </Reveal>
         <Reveal as="p" className="mt-3 text-base leading-relaxed text-neutral-500 dark:text-neutral-500 max-w-2xl">
-          I ship your products end to end — agentic pipelines, AWS infrastructure, React frontends — and write about how they actually get made.
+          You bring the product. I write the agent pipeline, the infrastructure and the frontend, then write about how it actually got made.
         </Reveal>
         <Reveal as="div" ref={roleListRef} className="role-list mt-6 flex flex-row flex-wrap items-center gap-x-6 gap-y-2 justify-center md:justify-start text-sm text-[var(--body)]">
           {ROLES.map((r) => (
