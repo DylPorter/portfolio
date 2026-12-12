@@ -48,7 +48,7 @@ export function Hero() {
           I build production AI systems across sourcing, healthcare, and education as a full-stack AI engineer in Hong Kong.
         </Reveal>
         <Reveal as="p" className="mt-3 text-base leading-relaxed text-neutral-500 dark:text-neutral-500 max-w-2xl">
-          You bring the product. I write the agent pipeline, the infrastructure and the frontend. Same person builds it, ships it, and answers when it breaks.
+          I ship your products end to end: agentic pipelines, AWS infrastructure, React frontends.
         </Reveal>
         <Reveal as="div" ref={roleListRef} className="role-list mt-6 flex flex-row flex-wrap items-center gap-x-6 gap-y-2 justify-center md:justify-start text-sm text-[var(--body)]">
           {ROLES.map((r) => (

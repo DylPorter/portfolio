@@ -190,14 +190,14 @@ function Home() {
 
         {/* ── CTA ──────────────────────────────────────── */}
         <Band id="contact" alt line="left" inner="py-12 md:py-20 gap-6">
-          <Reveal as="h2" className="text-4xl md:text-5xl font-bold tracking-[-0.02em] text-center">What are you<br />building?</Reveal>
           <Reveal as="div" className="card p-10 md:p-16 grid grid-cols-1 md:grid-cols-[1fr_1px_1fr] gap-10 md:gap-14 md:items-stretch">
             {/* Left — the pitch (centered on mobile, right-aligns toward the divider on desktop) */}
             <div className="flex flex-col justify-center gap-4 items-center text-center md:items-end md:text-right">
+              <h2 className="text-4xl font-bold tracking-[-0.02em]">Let's talk.</h2>
               <p className="text-[var(--body)] leading-relaxed max-w-sm">If you've got something in mind, whether it's a product, a hard AI problem, or an idea that needs shipping, I'd like to hear about it.</p>
             </div>
-            {/* Centered divider (desktop only) */}
-            <div className="hidden md:block bg-neutral-200 dark:bg-neutral-800" />
+            {/* Divider: horizontal on mobile (stacked), vertical on desktop */}
+            <div className="h-px w-full bg-neutral-200 dark:bg-neutral-800 md:h-auto md:w-px" />
             {/* Right — availability + contact (centered on mobile, left-aligned on desktop) */}
             <div className="flex flex-col justify-center gap-5 items-center text-center md:items-start md:text-left">
               <div className="flex flex-col gap-2">
